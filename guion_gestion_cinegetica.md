@@ -8,7 +8,7 @@
 > + **_Autor_**: Alumnos encargados de este tema, Curro Bonet-García (fjbonet@uco.es), IA Gemini.
 > + **Duración**: Una hora
 
-![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_gestion_cinegetica_gesteco_ccaa/2025_2026/imagenes/portada.png)
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_gestion_cinegetica_gesteco_ccaa/2025-2026/imagenes/portada.png)
 
 ---
 
@@ -298,7 +298,7 @@ El acusado éxodo demográfico desde las zonas rurales hacia los núcleos urbano
 
 ---
 
-[Aquí](https://github.com/aprendiendo-cosas/Te_gestion_cinegetica_gesteco_ccaa/archive/refs/tags/2025_2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/Te_gestion_cinegetica_gesteco_ccaa/archive/refs/tags/2025-2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ---
 
